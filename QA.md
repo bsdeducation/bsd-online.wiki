@@ -21,16 +21,12 @@ As functionality grows, so does testing complexity — making documentation esse
 
 ## 🧭 Quick Navigation
 
-### ✅ Project-Level Documentation
-- [[Project Overview & Architecture]]
-- ( wip )
-
-### ✅ Testing Documentation
+### Testing Documentation
 - [[Test Cases Index]]
 - [[Feature-Based Test Suites]]
 - ( wip )
 
-### ✅ Automation & Engineering
+### Automation
 - ( wip )
 
 ---

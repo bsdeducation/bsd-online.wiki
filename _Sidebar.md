@@ -1,10 +1,7 @@
 # 🏠 Home
 [[QA]]
 
-# 📂 Project Documentation
-[[Project Overview & Architecture]]
-
-# ✅ Test Cases
+# Test Cases
 [[Test Cases Index]]
 
 # ⚙️ Automation
