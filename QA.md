@@ -5,7 +5,7 @@ This wiki supports efficient collaboration across QA, Development, Product, and 
 
 ---
 
-## 🚀 About the Project
+## 🚀 About
 This platform consists of multiple expanding features and workflows across user and admin experiences.  
 As functionality grows, so does testing complexity — making documentation essential for clarity, consistency, and release confidence.
 
