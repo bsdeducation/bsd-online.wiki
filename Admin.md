@@ -30,18 +30,14 @@
 | P_07 | List Content | Verify project links | Click project title | e.g., 'Blockchain Simulation' | Navigates to detailed view |
 ---
 [[Assessments, Sandbox Templates, Glossary, Organisations]]
-- Follow same sub-structure as Projects: **Header/Count**, **Primary Action**, **Filtering**, **Sorting**, **Row Actions**, **List Content**.
-- Example repetitive tests: A_03, A_04, S_03, S_04, G_03, G_04, O_03, O_04, etc.
+
 ---
 [[Organisation Creation / Properties / Featured Flags]]
-- Keep in a separate **Org Management** section with subheaders: **Create Organisation**, **Properties Tab**, **Featured Flags**.
-- Include toggle tests, teacher perms, locales, custom logos, and validations.
+
 ---
 [[Users & Domains]]
-- **Users Tab**: Filters, Search, Add/Edit, Bulk Actions, CSV Import/Export.
-- **Domains**: Whitelist, auto-assign, subdomain behavior, validations.
+
 ---
 [[Contents Tab]]
-- Courses, Projects, Assessments, Sandbox Templates assigned to organisation.
-- Actions: Add/Remove/Save/Sort.
+
 
