@@ -2,18 +2,8 @@
 [[QA]]
 
 # Test Cases
-[[Test Cases Index]]
+[[GeneralTestCases]]
+[[Public]]
+[[Admin]]
 
 # ⚙️ Automation
-[[Automation Coverage Matrix]]
-[[Framework Setup & Execution Guide]]
-[[CI/CD Pipeline Integration]]
-[[Automation Reports & Dashboards]]
-
-
-# 📦 Tools & Environments
-[[Test Data & Test Accounts]]
-[[QA Tools & Access]]
-[[Environment Setup & Configurations]]
-
-

@@ -17,17 +17,6 @@ As functionality grows, so does testing complexity — making documentation esse
 - Provide visibility into testing status across releases/sprints
 - Centralize QA processes, standards, templates, and tools
 
----
-
-## 🧭 Quick Navigation
-
-### Testing Documentation
-- [[Test Cases Index]]
-- [[Feature-Based Test Suites]]
-- ( wip )
-
-### Automation
-- ( wip )
 
 ---
 
