@@ -1,5 +1,5 @@
 
-**Welcome to the Admin section. Use the links below to navigate:**
+**Welcome to the Admin Courses section. Use the links below to navigate:**
 
 [[Admin]] ,
 [[Projects]] , 
