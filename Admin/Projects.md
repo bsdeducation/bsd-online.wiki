@@ -1,20 +1,7 @@
-**Welcome to the Admin Courses section. Use the links below to navigate:**
+This section cover the functionality of the **Admin Project List View** module, including loading, filtering, sorting, actions, and search functionality. They ensure users can efficiently view, filter, sort, and manage projects.
 
-[[Admin]] ,
-[[Courses]] , 
-[[Assesments]] ,
-[[SandboxTemplates]] ,
-[[Glossary]] ,
-[[Organisation]] ,
-[[Bundles]] ,
-[[Users]] ,
-[[FindSandboxes]] ,
-[[EmailTemplates]] ,
-[[Tools]]
+<img width="1440" height="747" alt="Screenshot 2025-12-02 at 11 45 17 PM" src="https://github.com/user-attachments/assets/04bfb5b0-0fda-4368-8147-3855434f2699" />
 
----
-
-These test cases cover the functionality of the **Admin Project List View** module, including loading, filtering, sorting, actions, and search functionality. They ensure users can efficiently view, filter, sort, and manage projects.
 
 | Test Case ID | Module / Feature       | Test Scenario                                         | Test Case                                                      | Test Data                           | Expected Result                                                                                  |
 |--------------|----------------------|------------------------------------------------------|----------------------------------------------------------------|------------------------------------|-------------------------------------------------------------------------------------------------|
