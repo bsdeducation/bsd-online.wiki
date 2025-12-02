@@ -1,7 +1,7 @@
 
 **Admin Landing Page**
 
-This section verifies that the **_Admin Landing Page_** loads correctly and displays the **Welcome with the logged-in username** , **Active Users** , **Daily Active Users** , **Open campus metrics** , **Alerts** and **Useful links**. This ensures that key overview data is visible, accurate , and accessible to the admin upon login.
+This section verifies that the **_Admin Landing Page_** loads correctly and displays the Welcome with the logged-in username , Active Users, Daily Active Users, Open campus metrics, Alerts and Useful links. This ensures that key overview data is visible, accurate , and accessible to the admin upon login.
 
 <img width="1440" height="779" alt="Screenshot 2025-12-02 at 9 28 40 PM" src="https://github.com/user-attachments/assets/a8c8b4c4-e921-4477-8811-83f388e979d6" />
 
