@@ -1,5 +1,7 @@
 
-The Admin Courses Page displays all available courses, including their Title, Status, Level, and Organisation. Users can search, filter by tags, sort columns, create new courses, and import courses. The total number of courses is also shown.
+Admin Courses Page
+
+This section verifies that the Admin Courses Page loads correctly and displays all available courses including their Title, Status, Level, and Organisation. It also includes the total number of courses and confirms the functionality for searching, filtering by tags, sorting columns, creating new courses, and importing courses. This ensures comprehensive course management tools are functional and accessible for administrators.
 
 <img width="1439" height="746" alt="Screenshot 2025-12-02 at 11 14 42 PM" src="https://github.com/user-attachments/assets/20df6b05-f063-4e74-acc5-abb757d5a3bc" />
 
