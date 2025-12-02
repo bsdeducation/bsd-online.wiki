@@ -1,9 +1,5 @@
+**Welcome to the Admin section. Use the links below to navigate:**
 
-This section verifies that the **_Admin Landing Page_** loads correctly and displays the **Welcome with the logged-in username** , **Active Users** , **Daily Active Users** , **Open campus metrics** , **Alerts** and **Useful links**. This ensures that key overview data is visible, accurate , and accessible to the admin upon login.
-
----
-
-## Admin Tabs
 [[Courses]] ,
 [[Projects]] , 
 [[Assesments]] ,
@@ -17,11 +13,13 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 [[Tools]]
 
 ---
+**Admin Landing Page**
+
+This section verifies that the **_Admin Landing Page_** loads correctly and displays the **Welcome with the logged-in username** , **Active Users** , **Daily Active Users** , **Open campus metrics** , **Alerts** and **Useful links**. This ensures that key overview data is visible, accurate , and accessible to the admin upon login.
 
 <img width="1440" height="779" alt="Screenshot 2025-12-02 at 9 28 40 PM" src="https://github.com/user-attachments/assets/a8c8b4c4-e921-4477-8811-83f388e979d6" />
 
-
-## Admin Landing Page Testcases
+--- 
 
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
@@ -31,7 +29,8 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 
-## Active Users
+**Active Users**
+
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | AU_01 | Active Users | Verify Active Users widget is visible | Load dashboard | N/A | Active Users chart is displayed |
@@ -43,7 +42,7 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 
-## Daily Active Users
+**Daily Active Users**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | DAU_01 | Daily Active Users | Verify heatmap is displayed | Scroll dashboard | N/A | Daily Active Users heatmap is visible |
@@ -53,7 +52,7 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 
-## Open Campus Metrics 
+**Open Campus Metrics**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | OCM_01 | Open Campus Metrics | Verify metrics section is displayed | Scroll to metrics section | N/A | Open Campus Metrics section is visible |
@@ -62,7 +61,7 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 
-## Alerts
+**Alerts**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | AL_01 | Alerts | Verify alerts section is visible | Scroll dashboard | N/A | Alerts section is displayed |
@@ -72,7 +71,7 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 
-## Useful Links
+**Useful Links**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | UL_01 | Navigation | Verify Tools menu opens | Click Tools dropdown | N/A | Tools menu opens successfully |
