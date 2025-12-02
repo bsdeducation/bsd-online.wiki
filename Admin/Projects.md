@@ -1,4 +1,6 @@
-This section cover the functionality of the **Admin Project List View** module, including loading, filtering, sorting, actions, and search functionality. They ensure users can efficiently view, filter, sort, and manage projects.
+**Admin Projects Page**
+
+This section verifies that the **Admin Projects Page** module loads correctly and displays the list of projects along with the functionality for filtering, sorting, performing actions, and searching. This ensures users can efficiently view, filter, sort, and manage projects from the main list.
 
 <img width="1440" height="747" alt="Screenshot 2025-12-02 at 11 45 17 PM" src="https://github.com/user-attachments/assets/04bfb5b0-0fda-4368-8147-3855434f2699" />
 
