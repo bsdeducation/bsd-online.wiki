@@ -18,6 +18,9 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 
+<img width="1440" height="779" alt="Screenshot 2025-12-02 at 9 28 40 PM" src="https://github.com/user-attachments/assets/a8c8b4c4-e921-4477-8811-83f388e979d6" />
+
+
 ## Admin Landing Page Testcases
 
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
