@@ -1,43 +1,69 @@
-# Admin Dashboard Test Cases
+# Admin
+Admin Dashboard – This section verifies that the admin landing page loads correctly and displays the **Welcome with the logged-in username**, **Active Users**, **Daily Active Users**, **Open campus metrics**, **Alerts** and **Useful links**.This ensures that key overview data is visible, accurate, and accessible to the admin upon login.
+---
+## Admin Tabs
+[[Courses]]
+[[Projects]]
+[[Assesments]]
+[[SandboxTemplates]]
+[[Glossary]]
+[[Organisation]]
+[[Bundles]]
+[[Users]]
+[[FindSandboxes]]
+[[EmailTemplates]]
+[[Tools]]
 
-## Dashboard Filters
-| Test ID | Test Type | Description | Steps | Test Data | Expected Result |
-|---------|-----------|-------------|-------|-----------|----------------|
-| AD_01 | Filter & Count | Verify default filter is selected and total count displayed | Verify 'last 7 days' filter button highlighted | Default state | 'Last 7 days' selected, total count visible |
-| AD_02 | Filter | Verify selecting 'last 30 days' updates total count | Click 'last 30 days' | N/A | Button selected, total count updates |
-| AD_03 | Filter | Verify selecting 'YTD' updates total count | Click 'YTD' | N/A | Button selected, total count updates |
-| AD_04 | Filter | Verify switching back to default filter | Click 'last 7 days' after YTD | N/A | Count reverts to 7-day total |
----
-## Courses
-| Test ID | Test Type | Description | Steps | Test Data | Expected Result |
-|---------|-----------|-------------|-------|-----------|----------------|
-| C_01 | Header / Count | Verify total courses displayed | Check course count badge | Course count: 358 | Badge shows correct total |
-| C_02 | Search | Verify search is functional | Enter 'TechFuture' in search | TechFuture | Only matching courses displayed |
-| C_03 | Primary Action | Verify 'New course' button | Click '+ New course' | N/A | Navigates to Create New Course form |
-| C_04 | Primary Action | Verify 'Import course' button | Click 'Import course' | N/A | Modal/page for uploading course appears |
-| C_05 | Sorting | Verify sorting by Title | Click 'Title' column header | N/A | Courses sorted alphabetically, arrow indicator visible |
-| C_06 | List Content | Verify course links | Click any listed course | e.g., 'CodePacks' | Navigates to detailed view |
----
-## Projects (Filtered, Sorting, Row Actions)
-| Test ID | Test Type | Description | Steps | Test Data | Expected Result |
-|---------|-----------|-------------|-------|-----------|----------------|
-| P_01 | Header / Count | Verify total projects displayed | Check project count badge | Total Projects: 1214 | Badge displays correct total |
-| P_02 | Primary Action | Verify 'New Project' button | Click '+ New Project' | N/A | Navigates to Create New Project form |
-| P_03 | Filtering | Verify 'Publish Status' dropdown | Select 'Internal' | N/A | Projects filtered correctly |
-| P_04 | Filtering | Verify 'Clear' button resets filter | Click 'Clear' after filtering | N/A | Shows all projects |
-| P_05 | Sorting | Verify sorting by Title | Click 'Title' column header | N/A | Projects sorted alphabetically |
-| P_06 | Row Actions | Verify ellipsis menu | Click '...' | N/A | Dropdown actions appear |
-| P_07 | List Content | Verify project links | Click project title | e.g., 'Blockchain Simulation' | Navigates to detailed view |
----
-[[Assessments, Sandbox Templates, Glossary, Organisations]]
+## Admin Landing Page Testcases
+
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|------------------|---------------|-----------|------------|------------------|
+| AD_01 | Admin Dashboard | Verify dashboard loads | Login as admin and access dashboard | Valid admin account | Dashboard loads successfully |
+| AD_02 | Admin Dashboard | Verify welcome message | Check welcome banner | Admin username | “Welcome {Admin Name}” is displayed |
+| AD_03 | Admin Dashboard | Verify header elements | Check tenant name & role | BSD Education, Admin | Tenant and role are displayed correctly |
 
 ---
-[[Organisation Creation / Properties / Featured Flags]]
+## Active Users
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|------------------|---------------|-----------|------------|------------------|
+| AU_01 | Active Users | Verify Active Users widget is visible | Load dashboard | N/A | Active Users chart is displayed |
+| AU_02 | Active Users | Verify total users count is shown | Check center value of chart | System data | Total active users count is visible |
+| AU_03 | Active Users | Verify Last 7 Days filter | Click "Last 7 Days" | N/A | Chart updates based on last 7 days |
+| AU_04 | Active Users | Verify Last 30 Days filter | Click "Last 30 Days" | N/A | Chart updates based on last 30 days |
+| AU_05 | Active Users | Verify YTD filter | Click "YTD" | N/A | Chart updates based on year-to-date |
+| AU_06 | Active Users | Verify filter highlights | Switch between filters | N/A | Selected filter is highlighted |
 
 ---
-[[Users & Domains]]
+## Daily Active Users
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|------------------|---------------|-----------|------------|------------------|
+| DAU_01 | Daily Active Users | Verify heatmap is displayed | Scroll dashboard | N/A | Daily Active Users heatmap is visible |
+| DAU_02 | Daily Active Users | Verify months are displayed | Check top labels | Jan–Dec | All months are displayed |
+| DAU_03 | Daily Active Users | Verify weekdays are displayed | Check left-side labels | M, W, F | Weekdays are displayed |
+| DAU_04 | Daily Active Users | Verify activity color intensity | Observe different blocks | System data | Higher activity shows darker color |
 
 ---
-[[Contents Tab]]
 
-
+## Open Campus Metrics 
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|------------------|---------------|-----------|------------|------------------|
+| OCM_01 | Open Campus Metrics | Verify metrics section is displayed | Scroll to metrics section | N/A | Open Campus Metrics section is visible |
+| OCM_02 | Open Campus Metrics | Verify total connected users count | Check connected users value | System data | Correct number is displayed |
+| OCM_03 | Open Campus Metrics | Verify total certificates issued | Check certificate count value | System data | Correct certificate number is displayed |
+---
+## Alerts
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|------------------|---------------|-----------|------------|------------------|
+| AL_01 | Alerts | Verify alerts section is visible | Scroll dashboard | N/A | Alerts section is displayed |
+| AL_02 | Alerts | Verify alert message content | Check alert text | Expected new users | Alert shows correct message |
+| AL_03 | Alerts | Verify alert icon is displayed | Check notification icon | N/A | Alert icon is visible |
+| AL_04 | Alerts | Verify alert date range | Check alert date | System data | Correct date range is shown |
+---
+## Useful Links
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|------------------|---------------|-----------|------------|------------------|
+| UL_01 | Navigation | Verify Tools menu opens | Click Tools dropdown | N/A | Tools menu opens successfully |
+| UL_02 | Navigation | Verify search icon works | Click search icon | Keyword | Search input opens |
+| UL_03 | Navigation | Verify mail icon opens | Click mail icon | N/A | Mail/notification page opens |
+| UL_04 | Navigation | Verify profile dropdown | Click admin profile | N/A | Profile dropdown opens |
+| UL_05 | Navigation | Verify tenant dropdown | Click tenant selector | BSD Education | Tenant list is displayed |
