@@ -1,6 +1,5 @@
-## Admin
 
-Admin Dashboard – This section verifies that the admin landing page loads correctly and displays the **Welcome with the logged-in username**, **Active Users**, **Daily Active Users**, **Open campus metrics**, **Alerts** and **Useful links**.This ensures that key overview data is visible, accurate, and accessible to the admin upon login.
+This section verifies that the **_Admin Landing Page_** loads correctly and displays the **Welcome with the logged-in username** , **Active Users** , **Daily Active Users** , **Open campus metrics** , **Alerts** and **Useful links**. This ensures that key overview data is visible, accurate , and accessible to the admin upon login.
 
 ---
 
