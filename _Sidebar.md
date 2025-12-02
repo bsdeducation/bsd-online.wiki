@@ -7,6 +7,12 @@ Use the links below to navigate:
 > * [[Admin]]
 > * [[Courses]]
 > * [[Projects]]
+> * [[Assessments]]
+> * [[SandboxTemplates]]
+> * [[Glossary]]
+> * [[Organisations]]
+> * [[Bundles]]
+> * [[Users]]
 
 *Public*
 > * [[Teacher]]
