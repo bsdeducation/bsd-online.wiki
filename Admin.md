@@ -1,6 +1,9 @@
-# Admin
+## Admin
+
 Admin Dashboard – This section verifies that the admin landing page loads correctly and displays the **Welcome with the logged-in username**, **Active Users**, **Daily Active Users**, **Open campus metrics**, **Alerts** and **Useful links**.This ensures that key overview data is visible, accurate, and accessible to the admin upon login.
+
 ---
+
 ## Admin Tabs
 [[Courses]]
 [[Projects]]
@@ -14,6 +17,8 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 [[EmailTemplates]]
 [[Tools]]
 
+---
+
 ## Admin Landing Page Testcases
 
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
@@ -23,6 +28,7 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 | AD_03 | Admin Dashboard | Verify header elements | Check tenant name & role | BSD Education, Admin | Tenant and role are displayed correctly |
 
 ---
+
 ## Active Users
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
@@ -34,6 +40,7 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 | AU_06 | Active Users | Verify filter highlights | Switch between filters | N/A | Selected filter is highlighted |
 
 ---
+
 ## Daily Active Users
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
@@ -50,7 +57,9 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 | OCM_01 | Open Campus Metrics | Verify metrics section is displayed | Scroll to metrics section | N/A | Open Campus Metrics section is visible |
 | OCM_02 | Open Campus Metrics | Verify total connected users count | Check connected users value | System data | Correct number is displayed |
 | OCM_03 | Open Campus Metrics | Verify total certificates issued | Check certificate count value | System data | Correct certificate number is displayed |
+
 ---
+
 ## Alerts
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
@@ -58,7 +67,9 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 | AL_02 | Alerts | Verify alert message content | Check alert text | Expected new users | Alert shows correct message |
 | AL_03 | Alerts | Verify alert icon is displayed | Check notification icon | N/A | Alert icon is visible |
 | AL_04 | Alerts | Verify alert date range | Check alert date | System data | Correct date range is shown |
+
 ---
+
 ## Useful Links
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
