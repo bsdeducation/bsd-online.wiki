@@ -1,6 +1,8 @@
 [Home](QA)
 
 ## TestCases
+Use the links below to navigate:
+
 *Admin*
 > * [[Admin]]
 > * [[Courses]]
@@ -14,6 +16,7 @@
 > * [[Authentication]]
 
 ## Automation
+
 
 
 
