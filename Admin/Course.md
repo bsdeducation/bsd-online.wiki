@@ -1,8 +1,7 @@
-## Admin_Courses Page
 
 The Courses Page displays all available courses, including their Title, Status, Level, and Organisation. Users can search, filter by tags, sort columns, create new courses, and import courses. The total number of courses is also shown.
 
-| **Test Case ID** | **Module / Feature**                  | **Test Scenario**                                     | **Test Case**                           | **Test Data**             | **Expected Result**                         |
+| Test Case ID | Module / Feature                 | Test Scenario                                    | Test Case                          | Test Data             | Expected Result                         |
 | ---------------- | ------------------------------------- | ----------------------------------------------------- | --------------------------------------- | ------------------------- | ------------------------------------------- |
 | AD_01            | Admin Dashboard                       | Verify dashboard loads successfully                   | Login as admin and access the dashboard | Valid admin account       | Admin dashboard loads without errors        |
 | AD_02            | Admin Dashboard – Welcome Banner      | Verify welcome message displays admin name            | Login as admin                          | Admin username            | “Welcome {username}” is displayed correctly |
