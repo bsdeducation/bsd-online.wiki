@@ -1,5 +1,21 @@
 
-The Courses Page displays all available courses, including their Title, Status, Level, and Organisation. Users can search, filter by tags, sort columns, create new courses, and import courses. The total number of courses is also shown.
+**Welcome to the Admin section. Use the links below to navigate:**
+
+[[Admin]] ,
+[[Projects]] , 
+[[Assesments]] ,
+[[SandboxTemplates]] ,
+[[Glossary]] ,
+[[Organisation]] ,
+[[Bundles]] ,
+[[Users]] ,
+[[FindSandboxes]] ,
+[[EmailTemplates]] ,
+[[Tools]]
+
+The Admin Courses Page displays all available courses, including their Title, Status, Level, and Organisation. Users can search, filter by tags, sort columns, create new courses, and import courses. The total number of courses is also shown.
+
+---
 
 | Test Case ID | Module / Feature                 | Test Scenario                                    | Test Case                          | Test Data             | Expected Result                         |
 | ---------------- | ------------------------------------- | ----------------------------------------------------- | --------------------------------------- | ------------------------- | ------------------------------------------- |
