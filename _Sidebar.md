@@ -1,9 +1,9 @@
-# 🏠 Home
+# Home
 [[QA]]
 
 # Test Cases
-[[GeneralTestCases]]
-[[Public]]
-[[Admin]]
+* [[GeneralTestCases]]
+* [[Public]]
+* [[Admin]]
 
-# ⚙️ Automation
+# Automation
