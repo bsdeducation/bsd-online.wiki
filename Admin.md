@@ -4,16 +4,16 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 ---
 
 ## Admin Tabs
-[[Courses]]
-[[Projects]]
-[[Assesments]]
-[[SandboxTemplates]]
-[[Glossary]]
-[[Organisation]]
-[[Bundles]]
-[[Users]]
-[[FindSandboxes]]
-[[EmailTemplates]]
+[[Courses]] ,
+[[Projects]] , 
+[[Assesments]] ,
+[[SandboxTemplates]] ,
+[[Glossary]] ,
+[[Organisation]] ,
+[[Bundles]] ,
+[[Users]] ,
+[[FindSandboxes]] ,
+[[EmailTemplates]] ,
 [[Tools]]
 
 ---
