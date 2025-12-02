@@ -1,9 +1,20 @@
-# Home
-[[QA]]
+[Home](QA)
 
-# Test Cases
-* [[GeneralTestCases]]
-* [[Public]]
-* [[Admin]]
+## TestCases
+*Admin*
+> * [[Admin]]
+> * [[Courses]]
+> * [[Projects]]
 
-# Automation
+*Public*
+> * [[Teacher]]
+> * [[Student]]
+
+*General TestCases*
+> * [[Authentication]]
+
+## Automation
+
+
+
+
