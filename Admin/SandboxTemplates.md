@@ -3,6 +3,7 @@
 
 This section verifies that the **Admin Sandbox Templates List Page** loads correctly and displays the total number of sandbox templates along with key details for each, including Title, Slug, Description, Level, Publish status, and the Courses they are used in. It also confirms the functionality for creating new sandbox templates, searching, filtering, and sorting columns. This ensures administrators can effectively view, manage, and track all available sandbox templates.
 
+<img width="1440" height="748" alt="Screenshot 2025-12-03 at 12 08 20 AM" src="https://github.com/user-attachments/assets/3d28a303-25b9-48fe-a75e-6c6c0836ef17" />
 
 ---
 
