@@ -1,20 +1,25 @@
-# Admin
-Admin Dashboard – This section verifies that the admin landing page loads correctly and displays the **Welcome with the logged-in username**, **Active Users**, **Daily Active Users**, **Open campus metrics**, **Alerts** and **Useful links**.This ensures that key overview data is visible, accurate, and accessible to the admin upon login.
----
-## Admin Tabs
-[[Courses]]
-[[Projects]]
-[[Assesments]]
-[[SandboxTemplates]]
-[[Glossary]]
-[[Organisation]]
-[[Bundles]]
-[[Users]]
-[[FindSandboxes]]
-[[EmailTemplates]]
+**Welcome to the Admin section. Use the links below to navigate:**
+
+[[Courses]] ,
+[[Projects]] , 
+[[Assesments]] ,
+[[SandboxTemplates]] ,
+[[Glossary]] ,
+[[Organisation]] ,
+[[Bundles]] ,
+[[Users]] ,
+[[FindSandboxes]] ,
+[[EmailTemplates]] ,
 [[Tools]]
 
-## Admin Landing Page Testcases
+---
+**Admin Landing Page**
+
+This section verifies that the **_Admin Landing Page_** loads correctly and displays the **Welcome with the logged-in username** , **Active Users** , **Daily Active Users** , **Open campus metrics** , **Alerts** and **Useful links**. This ensures that key overview data is visible, accurate , and accessible to the admin upon login.
+
+<img width="1440" height="779" alt="Screenshot 2025-12-02 at 9 28 40 PM" src="https://github.com/user-attachments/assets/a8c8b4c4-e921-4477-8811-83f388e979d6" />
+
+--- 
 
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
@@ -23,7 +28,9 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 | AD_03 | Admin Dashboard | Verify header elements | Check tenant name & role | BSD Education, Admin | Tenant and role are displayed correctly |
 
 ---
-## Active Users
+
+**Active Users**
+
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | AU_01 | Active Users | Verify Active Users widget is visible | Load dashboard | N/A | Active Users chart is displayed |
@@ -34,7 +41,8 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 | AU_06 | Active Users | Verify filter highlights | Switch between filters | N/A | Selected filter is highlighted |
 
 ---
-## Daily Active Users
+
+**Daily Active Users**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | DAU_01 | Daily Active Users | Verify heatmap is displayed | Scroll dashboard | N/A | Daily Active Users heatmap is visible |
@@ -44,22 +52,26 @@ Admin Dashboard – This section verifies that the admin landing page loads corr
 
 ---
 
-## Open Campus Metrics 
+**Open Campus Metrics**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | OCM_01 | Open Campus Metrics | Verify metrics section is displayed | Scroll to metrics section | N/A | Open Campus Metrics section is visible |
 | OCM_02 | Open Campus Metrics | Verify total connected users count | Check connected users value | System data | Correct number is displayed |
 | OCM_03 | Open Campus Metrics | Verify total certificates issued | Check certificate count value | System data | Correct certificate number is displayed |
+
 ---
-## Alerts
+
+**Alerts**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | AL_01 | Alerts | Verify alerts section is visible | Scroll dashboard | N/A | Alerts section is displayed |
 | AL_02 | Alerts | Verify alert message content | Check alert text | Expected new users | Alert shows correct message |
 | AL_03 | Alerts | Verify alert icon is displayed | Check notification icon | N/A | Alert icon is visible |
 | AL_04 | Alerts | Verify alert date range | Check alert date | System data | Correct date range is shown |
+
 ---
-## Useful Links
+
+**Useful Links**
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | UL_01 | Navigation | Verify Tools menu opens | Click Tools dropdown | N/A | Tools menu opens successfully |
