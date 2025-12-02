@@ -3,6 +3,8 @@
 
 This section verifies that the **Admin Assessment List Page** loads correctly and displays the total number of assessments along with key details for each, including Title, Slug, Description, Level, Publish status, Courses it belongs to, and the Last edited date. It also confirms the functionality for creating new assessments, searching, filtering, and sorting columns. This ensures administrators can effectively view, manage, and track all assessments.
 
+<img width="1440" height="748" alt="Screenshot 2025-12-02 at 11 52 46 PM" src="https://github.com/user-attachments/assets/5c048c4a-7cb9-4532-843e-7d65522b228d" />
+
 ---
 
 | Test Case ID | Module / Feature       | Test Scenario                                         | Test Case                                                      | Test Data                           | Expected Result                                                                                  |
