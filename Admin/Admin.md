@@ -1,12 +1,5 @@
-<<<<<<< Updated upstream
+
 **Welcome to the Admin section. Use the links below to navigate:**
-=======
-<<<<<<< HEAD:Admin/Admin.md
-## Admin
-=======
-**Welcome to the Admin section. Use the links below to navigate:**
->>>>>>> 6efef8f (Updated Admin (markdown)):Admin.md
->>>>>>> Stashed changes
 
 [[Courses]] ,
 [[Projects]] , 
@@ -21,9 +14,6 @@
 [[Tools]]
 
 ---
-**Admin Landing Page**
-
-This section verifies that the **_Admin Landing Page_** loads correctly and displays the **Welcome with the logged-in username** , **Active Users** , **Daily Active Users** , **Open campus metrics** , **Alerts** and **Useful links**. This ensures that key overview data is visible, accurate , and accessible to the admin upon login.
 
 **Admin Landing Page**
 
@@ -31,15 +21,8 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 <img width="1440" height="779" alt="Screenshot 2025-12-02 at 9 28 40 PM" src="https://github.com/user-attachments/assets/a8c8b4c4-e921-4477-8811-83f388e979d6" />
 
-<<<<<<< Updated upstream
---- 
-=======
-## Admin Landing Page Testcases
->>>>>>> 1895fc0 (Updated Admin (markdown)):Admin.md
---- 
->>>>>>> 6efef8f (Updated Admin (markdown)):Admin.md
->>>>>>> Stashed changes
-
+---
+ 
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | AD_01 | Admin Dashboard | Verify dashboard loads | Login as admin and access dashboard | Valid admin account | Dashboard loads successfully |
@@ -47,16 +30,8 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 | AD_03 | Admin Dashboard | Verify header elements | Check tenant name & role | BSD Education, Admin | Tenant and role are displayed correctly |
 
 ---
-
-<<<<<<< Updated upstream
 **Active Users**
 
-=======
->>>>>>> 1895fc0 (Updated Admin (markdown)):Admin.md
-**Active Users**
-
->>>>>>> 6efef8f (Updated Admin (markdown)):Admin.md
->>>>>>> Stashed changes
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | AU_01 | Active Users | Verify Active Users widget is visible | Load dashboard | N/A | Active Users chart is displayed |
@@ -67,15 +42,9 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 | AU_06 | Active Users | Verify filter highlights | Switch between filters | N/A | Selected filter is highlighted |
 
 ---
-<<<<<<< Updated upstream
 
 **Daily Active Users**
-=======
->>>>>>> 1895fc0 (Updated Admin (markdown)):Admin.md
 
-**Daily Active Users**
->>>>>>> 6efef8f (Updated Admin (markdown)):Admin.md
->>>>>>> Stashed changes
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | DAU_01 | Daily Active Users | Verify heatmap is displayed | Scroll dashboard | N/A | Daily Active Users heatmap is visible |
@@ -85,6 +54,7 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 **Open Campus Metrics**
+
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | OCM_01 | Open Campus Metrics | Verify metrics section is displayed | Scroll to metrics section | N/A | Open Campus Metrics section is visible |
@@ -93,13 +63,8 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 
 ---
 
-<<<<<<< Updated upstream
 **Alerts**
-=======
->>>>>>> 1895fc0 (Updated Admin (markdown)):Admin.md
-**Alerts**
->>>>>>> 6efef8f (Updated Admin (markdown)):Admin.md
->>>>>>> Stashed changes
+
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | AL_01 | Alerts | Verify alerts section is visible | Scroll dashboard | N/A | Alerts section is displayed |
@@ -108,15 +73,9 @@ This section verifies that the **_Admin Landing Page_** loads correctly and disp
 | AL_04 | Alerts | Verify alert date range | Check alert date | System data | Correct date range is shown |
 
 ---
-<<<<<<< Updated upstream
 
 **Useful Links**
-=======
->>>>>>> 1895fc0 (Updated Admin (markdown)):Admin.md
-=======
-**Useful Links**
->>>>>>> 6efef8f (Updated Admin (markdown)):Admin.md
->>>>>>> Stashed changes
+
 | Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
 |--------------|------------------|---------------|-----------|------------|------------------|
 | UL_01 | Navigation | Verify Tools menu opens | Click Tools dropdown | N/A | Tools menu opens successfully |
