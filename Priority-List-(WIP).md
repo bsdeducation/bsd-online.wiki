@@ -14,7 +14,7 @@
 | 7        | C_06         | Save Configuration Changes (Assign/Remove)      | P2 Persistence Check: Ensures administrative changes (a frequent operation) are reliably saved. |
 | 8        | DC_01        | Delete a Classroom Permanently                  | P2 Destructive CRUD: Crucial verification that permanent deletion is clean and protected. |
 | 9        | SS_01        | Submit a Sandbox Project                        | P2 Workflow End-point: Verifies the final critical step in a student's workflow (project submission). |
-| 10       | U_01         | Add Multiple Users via CSV Upload               | P2 Bulk Operation: Automates a high-volume, repetitive onboarding process.          |
+
 
 | Priority | Test Case ID | Test Case (Summary)                                      | Automation Rationale                                                                 |
 |----------|--------------|-----------------------------------------------------------|---------------------------------------------------------------------------------------|
