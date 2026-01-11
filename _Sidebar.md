@@ -16,6 +16,9 @@ Use the links below to navigate:
 
 *Public*
 > * [[Teacher]]
+> * [[Library]]
+> * [[Sandboxes]]
+> * [[Portfolio]]
 > * [[Student]]
 
 *General TestCases*
