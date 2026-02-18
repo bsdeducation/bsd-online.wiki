@@ -20,6 +20,7 @@ Use the links below to navigate:
 > * [[Sandboxes]]
 > * [[Portfolio]]
 > * [[DB API]]
+> * [[Files API]]
 > * [[Student]]
 
 *General TestCases*
