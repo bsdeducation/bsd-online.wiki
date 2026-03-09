@@ -21,6 +21,7 @@ Use the links below to navigate:
 > * [[Portfolio]]
 > * [[DB API]]
 > * [[Files API]]
+> * [[Resource Manager]]
 > * [[Student]]
 
 *General TestCases*
