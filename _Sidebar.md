@@ -15,7 +15,7 @@ Use the links below to navigate:
 > * [[Users]]
 
 *Public*
-> * [[Teacher]]
+> * [[TeacherClassroom]]
 > * [[Library]]
 > * [[Sandboxes]]
 > * [[Portfolio]]
