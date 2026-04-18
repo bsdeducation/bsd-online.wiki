@@ -24,3 +24,26 @@ This section verifies that the **Admin Courses Page** loads correctly and displa
 | AD_13            | Admin Dashboard – Header              | Verify tenant name is displayed                       | Check top-right tenant dropdown         | BSD Education             | Correct tenant name is shown                |
 | AD_14            | Admin Dashboard – Header              | Verify admin role is displayed                        | Check role near username                | Admin                     | Admin role is displayed correctly           |
 | AD_15            | Admin Dashboard – Navigation          | Verify Tools menu is accessible                       | Click Tools dropdown                    | N/A                       | Tools menu opens successfully               |
+
+
+---
+These test cases cover the Admin IDE Course Builder and Package Management, ensuring that courses, projects, and resources can be added, organized, copied, and synced correctly, including restrictions for Google Drive synced content and visibility rules in classrooms
+
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|-------------|------------------|--------------|-----------|-----------|-----------------|
+| TC-133 | Admin IDE | Open course builder | 1. Go to Admin IDE <br> 2. Click Courses | Admin account | Courses section opens successfully |
+| TC-134 | Course Builder | Navigate QA drive sync package | 1. Open TechConnected path <br> 2. Open QA drive new sync | Existing package | Package loads correctly |
+| TC-135 | Course Builder | Add project/resources | 1. Add project/resource into package | Project/Sandbox | Content is added successfully |
+| TC-136 | Course Builder | Verify package thumbnails | 1. View builder screen | Added content | Small preview images display correctly |
+| TC-137 | Course Builder | Reorder contents | 1. Drag and reorder items | Package items | Order updates successfully |
+| TC-138 | Course Builder | Google Drive sync restriction | 1. Try deleting synced content | Google Drive synced item | Remove button is disabled |
+| TC-139 | Course Builder | Open PDF file | 1. Open PDF resource | PDF file | PDF opens successfully |
+| TC-140 | Lesson Builder | Create lesson | 1. Create lesson <br> 2. Add resources | Lesson group | Lesson is created successfully |
+| TC-141 | Lesson Builder | Add custom steps | 1. Add info/video/quiz steps | Lesson content | Steps are added correctly |
+| TC-142 | Course Builder | Copy/Paste steps | 1. Copy step (3-dot menu) <br> 2. Paste from clipboard | Info/video/quiz step | Step is pasted at correct position |
+| TC-143 | Clipboard Access | Clipboard permission handling | 1. Try paste action | Browser clipboard | Access request appears and works |
+| TC-144 | Course Builder | Add sandbox extension | 1. Add project sandbox extension | Sandbox project | Extension is added successfully |
+| TC-145 | Course Builder | Save package | 1. Save course package | Completed package | Package is saved successfully |
+| TC-146 | Organization | Add package to org | 1. Save to organization | Course package | Package is available in org |
+| TC-147 | Classroom Integration | Add package to classroom | 1. Add package <br> 2. View in learner | Classroom | Students can see package content |
+| TC-148 | Visibility Rules | Teacher-only / None settings | 1. Apply visibility setting | Course content | Visibility rules are enforced correctly |
