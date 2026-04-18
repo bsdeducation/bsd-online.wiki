@@ -13,6 +13,7 @@ Use the links below to navigate:
 > * [[Organisations]]
 > * [[Bundles]]
 > * [[Users]]
+> * [[OrgTemplateEmails]]
 
 *Public*
 > * [[TeacherClassroom]]
