@@ -23,6 +23,7 @@ Use the links below to navigate:
 > * [[Files API]]
 > * [[Resource Manager]]
 > * [[StudentClassroom]]
+> * [[ManageStudent]]
 
 *General TestCases*
 > * [[Authentication]]
