@@ -27,6 +27,7 @@ Use the links below to navigate:
 *General TestCases*
 > * [[Authentication]]
 > * [[Translation]]
+> * [[SearchFunction]]
 
 ## Automation
 > * [[Priority List (WIP)]]
