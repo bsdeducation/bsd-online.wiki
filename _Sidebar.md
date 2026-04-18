@@ -18,6 +18,7 @@ Use the links below to navigate:
 *Public*
 > * [[TeacherClassroom]]
 > * [[Library]]
+> * [[TeacherTeaching&Enrolled Views]]
 > * [[Sandboxes]]
 > * [[Portfolio]]
 > * [[DB API]]
