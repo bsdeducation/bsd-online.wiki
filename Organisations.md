@@ -21,3 +21,30 @@ This section verifies that the **Admin Organisations List Page** loads correctly
 | O-L-010      | Action: More Options    | Verify the 'More Options' menu (ellipsis) for an organisation. | Click the ellipsis (...) icon on the row for "Perry Local School District". | Click ellipsis for 'Perry Local...' | A dropdown menu (e.g., Edit, Archive, Delete) should appear.                                     |
 
 ---
+These test cases cover the Admin Organization Management (Org IDE), including permissions, feature flags, user management, CSV import/export, content access control, and validation of how organization settings reflect in the learner experience.
+
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|-------------|------------------|--------------|-----------|-----------|-----------------|
+| TC-176 | Organization | Open organization settings | 1. Go to Admin IDE <br> 2. Open QA Org | Admin account | Organization page opens successfully |
+| TC-177 | Org Access Control | Content access settings | 1. Check access controls | Org settings | Only allowed access types (inherit/unlimited) are available |
+| TC-178 | Teacher Permissions | Manage classroom toggle | 1. Enable/disable permission | Teacher role | Permission correctly updates access |
+| TC-179 | Teacher Permissions | Register student restriction | 1. Disable register students <br> 2. Try in classroom | Teacher account | Student registration is blocked |
+| TC-180 | Feature Flags | Toggle BSD chat support | 1. Enable/disable feature flag | Org settings | Feature enables/disables correctly |
+| TC-181 | Feature Flags | Google Slide link visibility | 1. Toggle feature | Org settings | Feature appears/disappears correctly |
+| TC-182 | Feature Flags | Ask for help feature | 1. Enable feature | Org settings | Feature becomes active in classroom |
+| TC-183 | Organization Branding | Custom logo upload | 1. Upload logo | Image file | Logo updates successfully |
+| TC-184 | Organization Settings | Location & locale settings | 1. Set location and locales | Org config | Settings are saved correctly |
+| TC-185 | User Management | Add user quotas | 1. Set per-student quota | Org users | Quota is applied correctly |
+| TC-186 | User Management | Add teachers/students | 1. Add users in tabs | User list | Users are assigned successfully |
+| TC-187 | User Management | Export CSV | 1. Click export CSV | User data | CSV file downloads correctly |
+| TC-188 | User Management | Import CSV | 1. Upload CSV <br> 2. Validate data | Teacher/student CSV | Users are imported correctly |
+| TC-189 | User Management | Generate login URL | 1. Import users <br> 2. Generate link | Imported users | Login URLs are generated successfully |
+| TC-190 | User Management | Search users | 1. Search by name/email | User data | Matching users displayed |
+| TC-191 | User Profile | Edit user properties | 1. Open profile <br> 2. Edit fields | Gender/name/age | Updates are saved successfully |
+| TC-192 | User Profile | Remove user from org | 1. Open profile <br> 2. Remove org | Assigned user | User is removed successfully |
+| TC-193 | Chat Support | Enable chat support | 1. Enable feature <br> 2. Check UI | User account | Chat icon becomes visible |
+| TC-194 | Chat Support | Disable chat support | 1. Disable feature | User account | Chat icon is hidden/disabled |
+| TC-195 | Tenant Switching | Switch org tenant | 1. Change tenant <br> 2. Switch back | Test users | User data updates per tenant |
+| TC-196 | User Roles | Assign/remove roles | 1. Add roles <br> 2. Remove roles | content-manager/org-manager | Roles update correctly |
+| TC-197 | Organization Content | Add packages/sandboxes/projects | 1. Add content <br> 2. Save | Course/package data | Content is saved successfully |
+| TC-198 | Learner Sync | Verify learner content | 1. Login as student <br> 2. Check content | Student account | Added content appears in learner view |
