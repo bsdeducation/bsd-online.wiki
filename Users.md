@@ -18,3 +18,21 @@ This section verifies that the **Admin User Search Page** loads correctly and di
 | U-S-007      | Guidance Link    | Verify the user guidance for Organisation search is present and correct. | Check the descriptive text below the main heading.                         | N/A                                        | The text "To find users belonging to a specific org, go to the org page and click the users tab" should be displayed correctly. |
 
 ---
+
+These test cases cover the Admin IDE Users Management feature, including searching users, editing profiles, managing roles and tenants, viewing progress/activity, chat support settings, and critical user actions like deletion and org removal.
+
+| Test Case ID | Module / Feature | Test Scenario | Test Case | Test Data | Expected Result |
+|-------------|------------------|--------------|-----------|-----------|-----------------|
+| TC-211 | Admin Users | Open Users section | 1. Go to Admin IDE <br> 2. Click Users | Admin account | Users section opens successfully |
+| TC-212 | User Management | Search user | 1. Search by name/email | Existing user | Matching user results displayed |
+| TC-213 | User Profile | Open profile dialog | 1. Click user <br> 2. Open profile | User account | Profile dialog appears correctly |
+| TC-214 | User Profile | Edit user details | 1. Modify gender/name/age <br> 2. Save | User data | Changes are saved successfully |
+| TC-215 | User Profile | Remove organization from user | 1. Remove org association | Assigned user | Org is removed from user profile |
+| TC-216 | User Progress | Open progress button | 1. Click progress in profile | User account | Progress dialog opens correctly |
+| TC-217 | Chat Support | Chat icon enable/disable | 1. Toggle chat support setting | User with/without access | Chat icon shows or hides correctly |
+| TC-218 | Tenant Management | Switch tenant | 1. Change BSD → Techgirlz <br> 2. Switch back | Test user | Tenant updates correctly |
+| TC-219 | User Roles | Assign/remove roles | 1. Add roles <br> 2. Remove roles | content-manager/org-manager | Roles update correctly |
+| TC-220 | Activity Tab | View activity progress | 1. Open activity tab | User account | Progress data is displayed correctly |
+| TC-221 | Progress Validation | Sandbox/project sync check | 1. Compare learner side data | Sandbox/project data | Data matches learner view correctly |
+| TC-222 | Navigation | Open sandbox from progress | 1. Click sandbox item | Sandbox link | Redirects to correct sandbox URL |
+| TC-223 | User Management | Delete user account | 1. Delete user from profile | Test user | User is permanently deleted (no recovery) |
