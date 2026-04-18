@@ -30,6 +30,7 @@ Use the links below to navigate:
 > * [[SearchFunction]]
 > * [[Dashboard]]
 > * [[AskforHelpFeature]]
+> * [[ChatSupport]]
 
 
 ## Automation
