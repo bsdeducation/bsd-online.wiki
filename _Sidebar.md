@@ -29,6 +29,7 @@ Use the links below to navigate:
 > * [[Translation]]
 > * [[SearchFunction]]
 > * [[Dashboard]]
+> * [[AskforHelpFeature]]
 
 
 ## Automation
