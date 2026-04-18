@@ -26,6 +26,7 @@ Use the links below to navigate:
 
 *General TestCases*
 > * [[Authentication]]
+> * [[Translation]]
 
 ## Automation
 > * [[Priority List (WIP)]]
