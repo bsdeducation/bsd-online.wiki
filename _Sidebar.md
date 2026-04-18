@@ -22,7 +22,7 @@ Use the links below to navigate:
 > * [[DB API]]
 > * [[Files API]]
 > * [[Resource Manager]]
-> * [[Student]]
+> * [[StudentClassroom]]
 
 *General TestCases*
 > * [[Authentication]]
