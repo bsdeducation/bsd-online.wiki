@@ -31,6 +31,7 @@ Use the links below to navigate:
 > * [[Dashboard]]
 > * [[AskforHelpFeature]]
 > * [[ChatSupport]]
+> * [[ClassroomCode]]
 
 
 ## Automation
