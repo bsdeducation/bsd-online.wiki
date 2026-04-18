@@ -28,6 +28,8 @@ Use the links below to navigate:
 > * [[Authentication]]
 > * [[Translation]]
 > * [[SearchFunction]]
+> * [[Dashboard]]
+
 
 ## Automation
 > * [[Priority List (WIP)]]
