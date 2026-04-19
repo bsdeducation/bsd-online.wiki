@@ -1,32 +1,103 @@
+🔐 Authentication
 
-| Priority | Test Case ID | Test Case (Summary)                                      | Automation Rationale                                                                 |
-|----------|--------------|-----------------------------------------------------------|---------------------------------------------------------------------------------------|
-| 1        | LP_04        | Standard Login with Valid Credentials                    | P0 Access: The absolute most critical path. If login fails, nothing else can be tested. |
-| 2        | LP_01        | Login via Google SSO                                     | P0 Access: Tests the primary external authentication method.                          |
-| 3        | CL_02        | Create a New Classroom                                 | P1 Core Business Value: Verifies the teacher's fundamental ability to create the platform's main resource. |
-| 4        | SL_01        | Open Classroom via QL Code (End-to-End)                 | P1 Core Student Path: Verifies the student's primary, streamlined access method.     |
-| 5        | AS_01        | Auto Save Functionality in Code Editor                 | P1 Core Feature: Verifies data integrity within the primary work area.               |
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| TC-149 | Authentication | Login with Google SSO | Click Google login | Google account | User logs in successfully |
+| TC-151 | Authentication | Username login validation | Enter username/password (valid & invalid) | Invalid credentials | Error message displayed |
+| TC-152 | Authentication | Email login validation | Enter email/password | Invalid email | Error message displayed |
+| TC-153 | Authentication | Login with QL code | Enter classroom QL code | Valid QL code | User redirected to classroom |
 
-| Priority | Test Case ID | Test Case (Summary)                             | Automation Rationale                                                                 |
-|----------|--------------|--------------------------------------------------|---------------------------------------------------------------------------------------|
-| 6        | C_04         | Assign Course to Organization                   | P2 Core Admin Setup: Verifies the ability to configure and make content available.   |
-| 7        | C_06         | Save Configuration Changes (Assign/Remove)      | P2 Persistence Check: Ensures administrative changes (a frequent operation) are reliably saved. |
-| 8        | DC_01        | Delete a Classroom Permanently                  | P2 Destructive CRUD: Crucial verification that permanent deletion is clean and protected. |
-| 9        | SS_01        | Submit a Sandbox Project                        | P2 Workflow End-point: Verifies the final critical step in a student's workflow (project submission). |
+---
+📊 Admin Dashboard
 
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| AD_01 | Admin Dashboard | Verify dashboard loads | Login and access dashboard | Valid admin | Dashboard loads successfully |
+| AD_02 | Admin Dashboard | Verify welcome message | Check welcome banner | Admin username | Welcome message displayed |
+| AD_05 | Admin Dashboard | Verify filters work | Click 7 days / 30 days / YTD | N/A | Chart updates correctly |
+| AU_03 | Active Users | Verify Last 7 Days filter | Click filter | N/A | Chart updates |
+| AU_04 | Active Users | Verify Last 30 Days filter | Click filter | N/A | Chart updates |
+| AU_05 | Active Users | Verify YTD filter | Click filter | N/A | Chart updates |
+| AU_06 | Active Users | Verify filter highlight | Switch filters | N/A | Selected filter highlighted |
+| OCM_02 | Open Campus Metrics | Verify connected users | Check value | System data | Correct number displayed |
+| OCM_03 | Open Campus Metrics | Verify certificates | Check value | System data | Correct number displayed |
+| AL_01 | Alerts | Verify alerts visible | Scroll dashboard | N/A | Alerts section displayed |
+| AL_02 | Alerts | Verify alert content | Check message | Expected data | Correct alert shown |
+| AL_03 | Alerts | Verify alert icon | Check icon | N/A | Icon visible |
 
-| Priority | Test Case ID | Test Case (Summary)                                      | Automation Rationale                                                                 |
-|----------|--------------|-----------------------------------------------------------|---------------------------------------------------------------------------------------|
-| 11       | LP_09        | Password Reset Link Use-Once Check                       | P3 Security: Critical business logic test for security, run after core access is stable. |
-| 12       | LP_10        | Account Lock/Unlock Behavior on Failed Logins            | P3 Security: Ensures failure handling and attack deterrence mechanisms work.         |
-| 13       | LP_06        | Login with Valid Quick Login (QL) Code                   | P3 Secondary Access: Coverage for an alternative student path.                        |
-| 14       | CL_01        | Search Bar Functionality on Landing Page                 | P3 Core UI: Basic navigation and filtering must be verified.                          |
-| 15       | CP_02        | Input and Save Answer in Project Step                    | P3 Core Interaction: General usage test within the project steps.                    |
-| 16       | AU_01        | Archive a Classroom                                      | P3 Workflow: Verifies resource lifecycle management (archiving).                     |
-| 17       | AD_02        | Dashboard Filter Update ('Last 30 days')                 | P3 UI/Data Integrity: Checks admin reporting features for correctness.               |
-| 18       | C_05         | Remove Course from Organization                         | P3 Secondary CRUD: Verifies content removal (less frequent than creation).           |
-| 19       | AMT_01       | Add a Secondary Teacher to a Classroom                  | P3 Collaboration: Verifies management of multiple users in a class.                  |
-| 20       | CL_03        | "Join Classroom" Modal Appearance                        | P3 Simple UI: Low-risk, basic UI check for full coverage.                             |
+---
+🧭 Navigation / Header
+
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| UL_01 | Navigation | Verify Tools menu | Click Tools dropdown | N/A | Menu opens |
+| UL_02 | Navigation | Verify search icon | Click search icon | Keyword | Input opens |
+| UL_03 | Navigation | Verify mail icon | Click mail icon | N/A | Mail page opens |
+| UL_04 | Navigation | Verify profile dropdown | Click profile | N/A | Dropdown opens |
+| UL_05 | Navigation | Verify tenant dropdown | Click tenant selector | BSD Education | List displayed |
+
+---
+📋 Project List
+
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| P-L-001 | List View | Load project list | Open page | N/A | List loads with correct count |
+| P-L-002 | Filter | Filter All | Select All | N/A | All projects visible |
+| P-L-003 | Filter | Filter Exclusive | Select Exclusive | N/A | Only exclusive projects shown |
+| P-L-004 | Filter | Filter by course | Search course | 2D Mini Game | Correct results shown |
+| P-L-005 | Sorting | Sort by Title | Click title header | N/A | Sorted A-Z |
+| P-L-006 | Action | New Project | Click button | N/A | Redirect to create page |
+| P-L-007 | Action | More options | Click ellipsis | N/A | Dropdown appears |
+| P-L-008 | Action | Clear filters | Apply then clear | Filters applied | Reset works |
+| P-L-009 | Search | Search project | Enter keyword | Blockchain | Matching results shown |
+
+---
+📋 Assessment List
+
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| A-L-001 | List View | Load assessments | Open page | N/A | Correct count displayed |
+| A-L-002 | Filter | Filter Internal | Select filter | Internal | Results filtered |
+| A-L-003 | Filter | Filter Level | Select level | 3 | Results filtered |
+| A-L-005 | Sorting | Sort by date | Click header | N/A | Sorted correctly |
+| A-L-006 | Action | New assessment | Click button | N/A | Redirect works |
+| A-L-007 | Search | Search assessment | Enter keyword | AI | Results shown |
+| A-L-008 | Action | Clear filters | Click clear | N/A | Filters reset |
+
+---
+🧪 Sandbox (Core Flows)
+
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| TC_SB_001 | Sandbox | Create sandbox | Enter title & desc | Sample data | Sandbox created |
+| TC_SB_004 | Sandbox | Edit title | Update title | New title | Saved successfully |
+| TC_SB_005 | Sandbox | Edit description | Update desc | New desc | Saved successfully |
+| TC_SB_006 | Sandbox | Save changes | Click save | Modified data | Changes persist |
+| TC_SB_011 | Share | Generate link | Click share | N/A | URL generated |
+| TC_SB_012 | Share | Open link | Use URL | N/A | Sandbox opens |
+| TC_SB_014 | Share | Download | Click download | N/A | Files downloaded |
+
+---
+🔎 Search (Users)
+
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| U-S-001 | Search | Search by email | Enter email | user@test.com | User displayed |
+| U-S-002 | Search | Search by username | Enter username | jsmith | User displayed |
+| U-S-005 | Search | Invalid search | Enter invalid | random | No results shown |
+| U-S-006 | Search | Partial search | Enter partial | john | Matching users shown |
+
+---
+🏫 Classroom
+
+| Test Case ID | Module | Test Scenario | Test Case | Test Data | Expected Result |
+|--------------|--------|--------------|-----------|----------|-----------------|
+| TC-224 | Classroom | Open Teaching tab | Click tab | Teacher account | Classroom cards visible |
+| TC-225 | Classroom | Validate card data | View cards | N/A | Data displayed correctly |
+| TC-227 | Classroom | Enrolled tab visibility | Click tab | Teacher/Student | Correct visibility |
+| TC-230 | Classroom | Icon validation | Check icons | N/A | Icons correct |
+| TC-235 | Classroom | Open project | Click project | N/A | Opens successfully |
+| TC-236 | Classroom | Open sandbox | Click sandbox | N/A | Editor opens |
 
 
 
